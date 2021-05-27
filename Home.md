@@ -1,0 +1,16 @@
+Welcome to the github-experiments wiki!
+
+## GitHub Actions quirks
+
+### Container jobs
+
+These are Docker container jobs.
+
+* `GITHUB_WORKSPACE`: `/__w/{repo}/{repo}` e.g. `/__w/github-experiments/github-experiments`
+* `HOME`: `/github/home`
+
+According to https://github.com/actions/runner/issues/878, these variables cannot be overridden, i.e. setting `jobs.<job-id>.container.options` to `--workdir=/home/openquake/work` would not work.
+
+Workaround: `sudo chown` them.
+
+See also https://docs.github.com/en/actions/reference/environment-variables
