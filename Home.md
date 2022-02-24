@@ -16,3 +16,15 @@ Workaround: `sudo chown openquake:openquake $GITHUB_WORKSPACE`.
 `HOME`, on the other hand, can be overridden.
 
 See also https://docs.github.com/en/actions/reference/environment-variables
+
+## Creating diagrams on GitHub wiki
+
+See [Creating diagrams - GitHub Docs](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams)
+
+```mermaid
+graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
+```
